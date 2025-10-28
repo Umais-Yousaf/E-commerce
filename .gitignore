@@ -7,10 +7,17 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Local environment files
 *.local
+.env
 
 # Editor directories and files
 .vscode/*
@@ -23,20 +30,11 @@ dist-ssr
 *.sln
 *.sw?
 
-# Hide environment variables
-.env
-
-# Hide dependencies
-node_modules/
-
-# Hide build files
-dist/
-build/
-
-# Hide private code folder
+# Hide private code folders
 secret/
 private/
+components/
 
-# Hide any files
+# Hide config or data files
 config.json
 data.json
