@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Hide environment variables
+.env
+
+# Hide dependencies
+node_modules/
+
+# Hide build files
+dist/
+build/
+
+# Hide private code folder
+secret/
+private/
+
+# Hide any files
+config.json
+data.json
